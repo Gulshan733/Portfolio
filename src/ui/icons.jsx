@@ -1,2 +1,0 @@
-const S = (p) => <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" {...p} />
-export const Arrow = ({ up, out }) => (up ? <S><path d="M10 16V4M4.5 9.5 10 4l5.5 5.5" /></S> : out ? <S width="16" height="16"><path d="M5 15 15 5M7 5h8v8" /></S> : <S><path d="M4 10h12M10.5 4.5 16 10l-5.5 5.5" /></S>)

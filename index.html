@@ -2,22 +2,173 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Gulshan Lulla. Apps, websites, ERPs and AI agents.</title>
-    <meta name="claude:search" content="Portfolio site of a software engineer, built as one continuous 3D ride. As you scroll, a chrome ball rolls over giant letters, past a slab that turns from phone to website to ERP, along boards showing client sites, through a searchable cloud of facts, down fifty moving pipes and into a coin funnel with contact details. Has an ask box and a header menu." />
-    <meta name="description" content="Gulshan Lulla is a software engineer in Bengaluru. He builds AI agents, iPhone and Android apps, websites and ERPs, after four years of banking software." />
-    <meta name="theme-color" content="#d23c08" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Gulshan Lulla, software engineer</title>
+    <meta name="description" content="Gulshan Lulla is a software engineer in Bengaluru. AI products now, banking software before that, and apps and websites in between." />
+    <meta name="theme-color" content="#fafafa" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="canonical" href="https://devgulshan.com/" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://devgulshan.com/" />
     <meta property="og:title" content="Gulshan Lulla" />
-    <meta property="og:description" content="I build everything. AI agents now, four years of banking software before that." />
+    <meta property="og:description" content="One idea, five ways to look at it." />
     <meta property="og:image" content="https://devgulshan.com/share.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Gulshan Lulla","url":"https://devgulshan.com/","jobTitle":"Software engineer","email":"mailto:gulshanlulla.work@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Bengaluru","addressCountry":"IN"},"sameAs":["https://www.linkedin.com/in/gulshanlulla","https://github.com/Gulshan733"]}</script>
+    <noscript><style>body { overflow: auto !important; } .bar, .stage, .run, #room, .back { display: none !important; } .notes[hidden] { display: block !important; position: static !important; visibility: visible !important; transform: none !important; }</style></noscript>
   </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
+  <body class="loading">
+    <canvas id="room" aria-hidden="true"></canvas>
+
+    <header class="bar">
+      <a id="home" class="me" href="#name" data-stop="0">Gulshan Lulla</a>
+      <nav aria-label="Stops">
+        <a href="#work" data-stop="1">Work</a>
+        <a href="#stack" data-stop="2">Experience</a>
+        <a href="#map" data-stop="3">Skills</a>
+        <a href="#turn" data-stop="4">Contact</a>
+        <button id="open-notes">Just the facts</button>
+      </nav>
+    </header>
+
+    <main id="stage" class="stage">
+      <div id="table" class="table">
+        <section class="cover" aria-label="Gulshan Lulla">
+          <h1 id="name" class="name"><span>Gulshan Lulla</span></h1>
+          <div class="intro">
+            <p class="say">Software engineer. Apps, websites, AI, and the parts nobody sees.</p>
+            <button id="start" class="act"><i class="peg"></i>Play it for me</button>
+            <p class="hint">Or scroll. It’s only five stops.</p>
+          </div>
+        </section>
+
+        <section class="deck" id="work" aria-label="Work">
+          <a id="card" class="card" target="_blank" rel="noreferrer" tabindex="-1" aria-hidden="true"></a>
+          <div class="captions" id="captions">
+            <article data-href="https://switchlink.in">
+              <h2>Switchlink</h2>
+              <p>Homes that listen.</p>
+              <a href="https://switchlink.in" target="_blank" rel="noreferrer">switchlink.in</a>
+            </article>
+            <article data-href="https://www.biotradx.com">
+              <h2>BioTradX</h2>
+              <p>A market for leftovers.</p>
+              <a href="https://www.biotradx.com" target="_blank" rel="noreferrer">biotradx.com</a>
+            </article>
+            <article data-href="https://medhly.com">
+              <h2>Medhly</h2>
+              <p>AI that sits in on your calls.</p>
+              <a href="https://medhly.com" target="_blank" rel="noreferrer">medhly.com</a>
+            </article>
+            <article>
+              <h2>Knorbay</h2>
+              <p>Beauty, made in India.</p>
+              <span>Opening soon</span>
+            </article>
+          </div>
+          <div id="record" class="record" role="slider" tabindex="0" aria-label="Record. Drag to scratch, left and right arrows to change project" aria-valuemin="1" aria-valuemax="4" aria-valuenow="1"></div>
+          <i id="pivot" class="pivot"></i>
+          <svg id="leads" class="leads" aria-hidden="true"></svg>
+          <ol id="tracks" class="tracks" aria-label="Projects"></ol>
+          <div class="controls">
+            <button id="next" class="act"><i class="peg"></i><span>Next</span></button>
+            <button id="sound" class="act" aria-pressed="false"><i class="peg"></i><span>Sound off</span></button>
+            <p class="hint">Go on, scratch it.</p>
+          </div>
+        </section>
+
+        <section class="turn" id="turn" aria-label="Contact">
+          <div id="pad" class="pad" role="img" aria-label="Your turn. Draw on the table and your line stands up in paper."></div>
+          <div class="reach">
+            <a class="mail" href="mailto:gulshanlulla.work@gmail.com">gulshanlulla.work@gmail.com</a>
+            <p class="ways"><a href="https://www.linkedin.com/in/gulshanlulla" target="_blank" rel="noreferrer">LinkedIn</a><a href="https://github.com/Gulshan733" target="_blank" rel="noreferrer">GitHub</a></p>
+          </div>
+          <div class="keep">
+            <button id="keep" class="act"><i class="peg"></i><span>Keep it</span></button>
+            <button id="wipe" class="act"><i class="peg"></i><span>Clear</span></button>
+          </div>
+        </section>
+      </div>
+
+      <section class="stack" id="stack" aria-label="Experience">
+        <div class="told">
+          <h2>The full stack</h2>
+          <p>Fintech at Tyfone. AI products at Capgemini.</p>
+          <p id="news" class="news" aria-live="polite"></p>
+          <button id="send" class="pill">Send ₹500</button>
+        </div>
+        <svg id="ties" class="leads" aria-hidden="true"></svg>
+        <ol id="floors" class="floors"></ol>
+        <div id="grab" class="grab" aria-hidden="true"></div>
+      </section>
+
+      <section class="night" id="map" aria-label="Skills">
+        <div class="where"><h2 id="dest">Where to?</h2><p id="count">Pick a destination</p></div>
+        <svg id="metro" class="metro" role="group" aria-label="A metro map of the technologies Gulshan works with"></svg>
+      </section>
+    </main>
+    <div id="run" class="run" aria-hidden="true"></div>
+
+    <section id="notes" class="notes" aria-label="Just the facts" hidden>
+      <div class="sleeve">
+        <button id="close-notes" class="back">Back to the fun part</button>
+        <div class="top">
+          <h2>Just the facts</h2>
+          <div>
+            <p>I’m Gulshan Lulla, a software engineer in Bengaluru, almost five years in. I like old machines, new ones, and working out why either of them stopped.</p>
+            <p class="ways"><a href="mailto:gulshanlulla.work@gmail.com">gulshanlulla.work@gmail.com</a><a href="https://www.linkedin.com/in/gulshanlulla" target="_blank" rel="noreferrer">LinkedIn</a><a href="https://github.com/Gulshan733" target="_blank" rel="noreferrer">GitHub</a></p>
+          </div>
+        </div>
+
+        <div class="cols">
+          <section>
+            <h3>Worked at</h3>
+            <h4>Capgemini</h4>
+            <p class="when">September 2026 to now</p>
+            <p>AI products in Python. Software that guesses has to sit next to software that mustn’t, and I like working on the join.</p>
+            <h4>Tyfone</h4>
+            <p class="when">2022 to September 2026</p>
+            <p>Digital banking, in Java and Spring Boot. Real-time payments, fraud checks on live transactions, connections to the old systems that banks actually run on, and moving customers’ accounts to AWS without anyone being locked out. Later, a server that lets AI agents work with bank data without ever seeing who it belongs to.</p>
+            <h4>CDAC ACTS</h4>
+            <p>PG Diploma in computing. A+, All India Rank 9. Before that, a bachelor’s in computer science.</p>
+          </section>
+          <section>
+            <h3>Made</h3>
+            <h4><a href="https://switchlink.in" target="_blank" rel="noreferrer">Switchlink</a></h4>
+            <p>Smart touch switches, locks and curtains. The site opens on a living room you can control.</p>
+            <h4><a href="https://www.biotradx.com" target="_blank" rel="noreferrer">BioTradX</a></h4>
+            <p>A marketplace for biomass, used oil and recyclables, with an AI that helps with the haggling.</p>
+            <h4><a href="https://medhly.com" target="_blank" rel="noreferrer">Medhly</a></h4>
+            <p>My own product. A desktop AI assistant for live meetings.</p>
+            <h4>Knorbay</h4>
+            <p>A beauty store for Indian brands. Not open yet.</p>
+            <h4>And</h4>
+            <p>Websites for cafés and schools. iPhone, Android and desktop apps. CRMs and ERPs. Several automations that each replaced a spreadsheet nobody wanted to open.</p>
+          </section>
+          <section>
+            <h3>Works with</h3>
+            <h4>Mostly</h4>
+            <p>Java, Spring Boot, Python, FastAPI, Django, React</p>
+            <h4>For AI</h4>
+            <p>LLMs, RAG, agents, LangGraph, MCP, Bedrock, vector search</p>
+            <h4>For data</h4>
+            <p>PostgreSQL, MySQL, MongoDB, Redis, DynamoDB, Kafka</p>
+            <h4>To keep it running</h4>
+            <p>AWS, Azure, Docker, Kubernetes, Terraform, GitHub Actions</p>
+          </section>
+        </div>
+
+        <section class="why">
+          <h3>What you just saw</h3>
+          <dl>
+            <div><dt>Your point of view</dt><dd>One idea, five ways to look at it: as paper, as sound, from above, at night, and through your own hands.</dd></div>
+            <div><dt>Three lamps</dt><dd>Red, green and blue. In the white room they only make shadows. In the dark they make the metro lines. Same lamps.</dd></div>
+            <div><dt>One line</dt><dd>It writes my name, becomes the record’s groove, plugs into the stack, crosses the city and stops where yours starts.</dd></div>
+          </dl>
+          <p class="made">Drawn by code: no 3D files, no template. Logos belong to their owners.</p>
+        </section>
+      </div>
+    </section>
+    <script type="module" src="/src/main.js"></script>
   </body>
 </html>

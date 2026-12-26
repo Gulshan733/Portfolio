@@ -1,7 +1,5 @@
 node_modules
 dist
-deploy
-vocab
 *.log
 .env*
 .DS_Store

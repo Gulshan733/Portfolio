@@ -1,11 +1,9 @@
-# Design
+# Rules
 
-**Idea.** One ball, one track, six rooms. The scroll is the ball's motor: scroll down and it rolls, scroll up and it rolls back.
-**Rule.** Each room is one saturated colour, floor to sky, with one object in it. The next colour floods the floor from the ball, like paint.
-**First screen.** The name in ivory lacquer against a rising sun. Dark ember for the statement, sun yellow only for "Follow the ball."
-**Menu.** A dark lacquer strip in the room's own colour (`bar`, `onBar` in `themes.js`) with its own rail: the small ball crosses each label while you are in that room.
-**Type.** Mona Sans only. Wide and black (125%, 900) for the few big words; normal width for the rest.
-**Colour.** `--ink` and `--ground` come from the room's theme. Never hard-code a text colour.
-**Material.** Lacquer for the big object, polished metal for rails and ball, a wet mirror floor. Every object has a contact shadow.
-**Motion.** Scenes hold while there is something to read; the camera travels between them. No snapping, no sound.
-**Words.** One statement per stop. If it needs a paragraph, it goes in the ask box. Experience is the exception: three plain lines, like a résumé.
+1. One idea, five points of view: paper, sound, from above, at night, by your own hand.
+2. Three lamps do all the colouring. In the light they only make shadows; in the dark they make lines; through clear sheets they print.
+3. One line runs through: it writes the name, becomes the groove, feeds the stack, crosses the city and stops where the visitor starts.
+4. One scroll, one stop. Nobody is left between two.
+5. A stop gets a title, one sentence and something to touch. Everything longer lives on "Just the facts".
+
+Type: Familjen Grotesk. Ink #111, table #f7f7f7, night #000. Text 16px or larger (map names scale with the map), targets 44px or larger. Sound off by default. Reduced motion is respected.

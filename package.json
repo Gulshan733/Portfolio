@@ -1,25 +1,21 @@
 {
-  "name": "gulshan-portfolio",
+  "name": "devgulshan",
   "private": true,
-  "version": "6.0.0",
   "type": "module",
+  "version": "8.0.0",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview",
-    "facts": "python3 scripts/build_vectors.py ./vocab"
+    "preview": "vite preview"
   },
   "dependencies": {
-    "@fontsource-variable/mona-sans": "^6.0.0",
-    "react": "^19.3.1",
-    "react-dom": "^19.3.1",
+    "@fontsource-variable/familjen-grotesk": "^6.0.0",
     "three": "^0.188.0"
   },
   "devDependencies": {
-    "@tailwindcss/vite": "^4.3.5",
-    "@vitejs/plugin-react": "^6.4.0",
-    "opentype.js": "^2.0.2",
-    "tailwindcss": "^4.3.5",
-    "vite": "^8.4.6"
+    "@lobehub/icons-static-svg": "^1.107.0",
+    "playwright-core": "^1.66.1",
+    "vite": "^8.4.6",
+    "simple-icons": "^11.15.0"
   }
 }
