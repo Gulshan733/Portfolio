@@ -1,0 +1,13 @@
+# Built files have a content hash in their name, so they can be cached for a year.
+# index.html is revalidated on every visit, so a new deploy shows up immediately.
+<IfModule mod_headers.c>
+  <FilesMatch "-[A-Za-z0-9_-]{8}\.(js|css|woff2?)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+  <FilesMatch "^index\.html$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+</IfModule>
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE application/octet-stream application/json
+</IfModule>
